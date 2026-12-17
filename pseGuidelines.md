@@ -1,4 +1,7 @@
 # Proposed Photosensitive Epilepsy Hazard guidance
+
+**Version:** 1.0.1 (2026-12-17). See the [changelog](CHANGELOG.md).
+
 This introduction is informative.
 
 *This guidance extends other international guidelines to accommodate changes in technologies and content formats since those guidelines were initially developed. 
