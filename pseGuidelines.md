@@ -6,7 +6,7 @@ The basis for this text was originally from the paper "[International Guidelines
 The [original guidance text from the paper](guidelinesFromPaper.md) is also available.*
 
 ## Proposed Provision (Normative)
-There are no 1-second time spans, where there are more than 6 [luminance transition](#luminance-transition) or [red transition](#red-transition) [counts](#counts-transition-counts) where the transitions meet all the following criteria:
+There are no 1-second time spans where there are more than 6 [luminance transition](#luminance-transition) or [red transition](#red-transition) [counts](#counts-transition-counts) where the transitions meet all the following criteria:
 
  1. Alternate in direction,
  2. Equal or exceed the [critical transition difference](#critical-transition-difference),
