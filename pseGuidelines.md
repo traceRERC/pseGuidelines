@@ -99,11 +99,11 @@ _Note:_ This is a working value that may change as more is learned about photose
 where $L_{High}$ and $L_{Low}$ are the luminance of the high and low luminance states, respectively.
 
 ### Saturated red (equation)
-Colors where the red channel component is 80% or more of the total RGB color signal after gamma correction and any other transformations.
+Colors where the red channel component is 80% or more of the total RGB color signal, using linear (gamma-decoded) channel values after any other transformations.
 ```math
 R/(R+G+B) \geq 0.8 
 ```
-where $R$, $G$, & $B$ are the normalized linear values of the red, green, and blue channels after gamma correction and any other transformations.
+where $R$, $G$, & $B$ are the normalized linear values of the red, green, and blue channels (i.e., after decoding the transfer function, such as the sRGB gamma curve, and after any other transformations).
 
 ## References (Normative)
  - IEC 61966-2-1: Multimedia systems and equipment - Colour measurement and management - Part 2-1: Colour management - Default RGB colour space - sRGB. https://webstore.iec.ch/publication/6169
