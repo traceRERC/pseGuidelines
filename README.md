@@ -1,7 +1,7 @@
 # Proposed Photosensitive Epilepsy Guidelines - pseGuidelines
 This guidance extends other international guidelines on photosensitive epilepsy hazards to accommodate changes in technologies and content formats since those guidelines were initially developed. The intent of this repository is to house guidelines that can be adopted and adapted by others, including standards bodies.
 
- - [pseGuidelines.md](pseGuidelines.md) - guidelines available under a **CC BY 4.0 license** for potential adaptation.
+ - [pseGuidelines.md](pseGuidelines.md) - guidelines available under a **CC BY 4.0 license** for potential adaptation. ([Changelog](CHANGELOG.md) gives versions and changes to this version.)
  - [guidelinesFromPaper.md](guidelinesFromPaper.md) - guidelines from the paper (2024) under a **CC BY-ND 4.0 license** (no derivatives).
 
 ## Paper
