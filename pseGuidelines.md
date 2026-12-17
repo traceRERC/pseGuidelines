@@ -1,5 +1,5 @@
 # Proposed Photosensitive Epilepsy Hazard guidance
-This section is informative.
+This introduction is informative.
 
 *This guidance extends other international guidelines to accommodate changes in technologies and content formats since those guidelines were initially developed. 
 The basis for this text was originally from the paper "[International Guidelines for Photosensitive Epilepsy: Gap Analysis and Recommendations](https://doi.org/10.1145/3694790)" by J. Bern Jordan and Gregg C. Vanderheiden (2024). ACM Transactions on Accessible Computing. Vol. 17. Pages 17:1 - 17:35. 
